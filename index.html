@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Французский</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e6d9c1">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Французский">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="znak-192.png">
+<link rel="apple-touch-icon" href="znak-180.png">
+<link rel="stylesheet" href="shrifty.css">
+<style>
+html{--base:#e6d9c1;--on:#4a453b;--fold:#f6eddb;--line:rgba(80,70,50,.38);--sheet:#fefdfa;--soft:#655f53;--ink:#2a2926;--red:#a8362b;--hr:#d9d3c5;color-scheme:light}
+html[data-v="1"]{--base:#dfcdae;--on:#463f33;--fold:#f3e5c9;--sheet:#fdf4e3;--soft:#665c4b;--hr:#dccfb4}
+html[data-v="2"]{--base:#456655;--on:#f3f6ee;--fold:#4d705e;--line:rgba(226,240,226,.42)}
+html[data-v="3"]{--base:#254437;--on:#eef1e9;--fold:#34574a;--line:rgba(226,240,226,.34);--sheet:#fcf3e4;--soft:#655c4e;--hr:#dccfb4}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:var(--base);color:var(--ink);font:400 18px/1.55 Literata,Georgia,serif;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow-x:clip;-webkit-text-size-adjust:100%}
+#noise{position:fixed;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none;mix-blend-mode:multiply;z-index:-1}
+p,h1,h2{margin:0;font-weight:400}h1{font-size:28px;line-height:1.25}h2{font-size:22px;line-height:1.3;margin-top:6px}
+button{font:400 16px 'Golos Text',system-ui,sans-serif;color:inherit;background:none;border:0;padding:0;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-align:start}
+:focus-visible{outline:2px solid #2f527a;outline-offset:3px;border-radius:2px}[data-v="2"] nav :focus-visible,[data-v="3"] nav :focus-visible{outline-color:#fff}
+svg.i{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+nav{display:flex;align-items:flex-end;padding:8px 12px 0;min-height:74px;color:var(--on);width:100%;max-width:1104px;margin:0 auto}
+nav button{flex-direction:column;justify-content:center;gap:3px;min-width:74px;min-height:60px;padding:8px 8px 6px;font-size:14px;line-height:1.2}
+nav .on{font-weight:600}nav .tab{background:var(--fold);border:1px solid var(--line);border-bottom:0;border-radius:11px 11px 0 0;margin-bottom:-1px;z-index:2;min-height:66px;font-weight:600}
+main{flex:1;display:flex;flex-direction:column;gap:18px;padding:14px 16px 24px;width:100%;max-width:640px;margin:0 auto}
+main.wide{max-width:1104px}
+.sheet{background:var(--sheet);border-radius:2px;box-shadow:0 1.5px 6px rgba(28,25,18,.24);padding:26px 24px;display:flex;flex-direction:column;gap:16px}
+.grow{flex:1}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.wrap{display:flex;flex-wrap:wrap;gap:0 26px}
+.lab{font:400 14px/1.4 'Golos Text',system-ui,sans-serif;color:var(--soft)}
+hr{border:0;height:1px;background:var(--hr);margin:0;width:100%}
+.slip{min-height:58px;padding:12px 18px;justify-content:center;text-align:center;background:#d3dcc9;color:#2a2926;border-radius:2px;box-shadow:0 1.5px 6px rgba(28,25,18,.26);transform:rotate(-.4deg);font:400 21px/1.25 Literata,Georgia,serif}
+.slip.y{background:#e9e0c0;transform:rotate(.5deg)}.slip.r{background:#e6d2c8;transform:rotate(-.3deg)}.slip:active{transform:translateY(1px)}
+.slip[disabled]{opacity:.55;cursor:default}
+.q{color:#4a453b}.u{text-decoration:underline;text-decoration-color:#b9ae97;text-underline-offset:5px}
+.sel{font-weight:600;color:#3b6e4d;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}.snd{color:#3b6e4d!important}.fr{font-size:23px;line-height:1.45}.onb{color:var(--on)}.onb .lab,.lab.onb{color:var(--on)}
+textarea{width:100%;border:0;padding:0;resize:none;background:transparent;color:var(--ink);font:400 21px/1.6 Literata,Georgia,serif;outline:none}
+textarea:focus-visible{outline:none}textarea::placeholder{color:#857d6d}
+.big span{display:block;font-size:68px;line-height:1.05}.big.s span{font-size:36px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.days{display:flex;justify-content:space-between;text-align:center}.days div{min-width:26px}.days b{display:block;font-weight:400;font-size:20px}
+.dots{display:flex;align-items:baseline;gap:8px}.dots::before{content:"";order:1;flex:1;border-bottom:2px dotted #bdb6a6;transform:translateY(-4px)}.dots b{order:2;font-weight:400}
+.why{display:flex;flex-direction:column;gap:14px}.why i,.rule i{font-size:1.03em}
+.rule{display:flex;flex-direction:column;gap:14px}.card{border-radius:2px;box-shadow:0 1.5px 6px rgba(28,25,18,.22);padding:18px 20px;display:flex;flex-direction:column;gap:14px;color:#2a2926}.card.g{background:#d3dcc9;transform:rotate(-.3deg)}.card.r{background:#e6d2c8;transform:rotate(.3deg)}
+.ans{font-size:23px;line-height:1.35;display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 7px}
+.fix{display:inline-flex;flex-direction:column;align-items:center}.fix em{font:500 28px/1 Caveat,cursive;color:var(--red);white-space:nowrap}.fix s{text-decoration-color:var(--red);text-decoration-thickness:2px}.fix s.no{text-decoration:none;color:var(--red);line-height:.7}
+.ok{color:#3b6e4d}.tick{width:26px;height:22px;fill:none;stroke:#3b6e4d;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none;align-self:center}
+.sides{display:grid;gap:24px}@media(min-width:900px){.sides{grid-template-columns:1.15fr 1fr;gap:48px}.sides>.why{border-left:1.5px solid #c98d84;padding-left:28px}.wide .sheet{padding:36px 44px}}
+.ask{background:#e9e0c0;color:#2a2926;border-radius:2px;padding:14px 18px;display:flex;flex-direction:column;gap:4px}.ask textarea{font-size:18px}
+.keys{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--hr);padding-top:4px}.keys button{min-height:46px;justify-content:center;font:400 23px Literata,serif}
+.fold{background:var(--fold);border:1px solid var(--line);border-radius:9px;margin:0 auto 12px;padding:22px 12px;width:calc(100% - 16px);max-width:1088px}
+.fold .grid{display:grid;gap:18px;align-items:start}@media(min-width:820px){.fold{padding:28px}.fold .grid{grid-template-columns:1fr 1fr}}
+.fold .grid .grid{grid-template-columns:minmax(0,1fr)}.fold .sheet{padding:18px 20px;gap:12px}.word{border-top:1px solid var(--hr);padding-top:10px;display:flex;justify-content:space-between;gap:12px;line-height:1.35}.word .lab{text-align:right;flex:none}
+#vid{position:fixed;z-index:9;right:max(12px,calc(50vw - 540px));top:74px;width:min(290px,calc(100vw - 24px));background:var(--sheet);color:var(--ink);border-radius:4px;box-shadow:0 4px 18px rgba(20,16,6,.32);padding:14px 20px}#vid .wrap{gap:0 20px}#vid button.on{font-weight:600;text-decoration:underline;text-underline-offset:5px}
+#say{position:fixed;left:16px;right:16px;bottom:16px;margin:auto;max-width:520px;background:#2a2926;color:#fefdfa;padding:12px 18px;border-radius:4px;font:400 15px/1.45 'Golos Text',sans-serif;z-index:10}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg id="noise" aria-hidden="true"><filter id="nf"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#nf)"/></svg>
+<nav id="nav"></nav>
+<main id="app"><section class="sheet grow"><p class="lab">открываю журнал…</p></section></main>
+<div id="vid" hidden></div>
+<div id="say" role="status" hidden></div>
+<script src="zagotovka.js"></script>
+<script src="proverka.js"></script>
+<script>
+{
+const P = window.PACK, C = window.CHECK, $ = s => document.querySelector(s), app = $('#app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ALL = new Map([...P.fr.map(x => [x.id, { ...x, dir: 'fr' }]), ...P.ru.map(x => [x.id, { ...x, dir: 'ru' }])]);
+const plain = f => f.replace(/\s*\|\s*/g, ' ');
+const day = (n = 0) => { const d = new Date(); d.setHours(12); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') };
+const many = (n, a, b, c) => { const x = n % 100, y = n % 10; return x > 10 && x < 20 ? c : y === 1 ? a : y > 1 && y < 5 ? b : c };
+const ls = { get(k, d) { try { return JSON.parse(localStorage.getItem('fr-' + k)) ?? d } catch { return d } }, set(k, v) { try { localStorage.setItem('fr-' + k, JSON.stringify(v)) } catch {} } };
+
+/* ---------- журнал: лежит на этом устройстве ---------- */
+const J = { phrases: ls.get('phrases', {}), days: ls.get('days', {}), questions: ls.get('questions', {}), sessions: ls.get('sessions', {}) };
+const put = (c, id, v) => { if (v) J[c][id] = v; else delete J[c][id]; try { localStorage.setItem('fr-' + c, JSON.stringify(J[c])) } catch { tell('Журнал не записывается: браузер не даёт места. Закрой приватный режим и открой тренажёр снова.') } };
+
+/* ---------- всё своё с собой: загрузка на устройство ---------- */
+const web = /^http/.test(location.protocol); let load = web ? 'wait' : 'file', prog = null;
+const loadText = () => load === 'ok' ? 'Всё загружено, интернет не нужен' : load === 'file' ? 'Открыто из папки, интернет не нужен' : load === 'no' ? 'Этот браузер не умеет хранить тренажёр. Без интернета он здесь не откроется.' : navigator.standalone === false ? 'Для работы без интернета: «Поделиться», затем «На экран Домой». Открой тренажёр с нового значка и дождись здесь слов «Всё загружено».' : prog ? `Загружаю на устройство: ${prog[0]} из ${prog[1]}. Не закрывай до конца.` : 'Проверяю, всё ли загружено…';
+const showLoad = () => { const e = $('#load'); if (e) e.textContent = loadText() };
+async function stock() {
+  if (!web) return;
+  if (!('serviceWorker' in navigator)) { load = 'no'; return showLoad() }
+  const had = !!navigator.serviceWorker.controller; try { navigator.storage?.persist?.() } catch {}
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data?.n) { prog = [e.data.i, e.data.n]; showLoad() } });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) view === 'home' ? location.reload() : tell('Загружена новая заготовка. Она появится, когда откроешь тренажёр в следующий раз.') });
+  const go = async () => {
+    try {
+      const reg = await navigator.serviceWorker.register('sw.js'); if (reg.active) { load = 'ok'; showLoad() }
+      const w = reg.installing || reg.waiting; w?.addEventListener('statechange', () => { if (w.state === 'activated') { load = 'ok'; showLoad() } if (w.state === 'redundant' && load !== 'ok') setTimeout(go, 8000) });
+    } catch { if (navigator.serviceWorker.controller) load = 'ok'; else setTimeout(go, 15000); showLoad() }
+  };
+  go();
+}
+async function give() {
+  const data = JSON.stringify({ chto: 'журнал французского', pack: P.id, when: new Date().toISOString(), ...J }, null, 1), name = 'zhurnal-francuzskogo-' + day() + '.txt', f = new File([data], name, { type: 'text/plain' });
+  try { if (navigator.canShare?.({ files: [f] }) && noisy) return await navigator.share({ files: [f] }) } catch (e) { if (e.name === 'AbortError') return }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9e3); tell('Журнал сохранён в загрузки: ' + name);
+}
+async function takeBack(f) {
+  try { const d = JSON.parse(await f.text()); if (!d.phrases || !d.days) throw 0; for (const c of Object.keys(J)) { J[c] = d[c] || {}; ls.set(c, J[c]) } openSaved(); draw(); tell('Журнал из файла на месте.') } catch { tell('Это не файл журнала. Нужен тот, что начинается с «zhurnal-francuzskogo».') }
+}
+
+/* ---------- голос ---------- */
+let seq = 0; const noisy = matchMedia('(pointer:coarse)').matches;
+const V = Object.assign({ v: 0, voice: 'both', sp: 'calm' }, ls.get('view', {})); if (!['both', '0', '4'].includes(V.voice)) V.voice = 'both';
+const nap = ms => new Promise(r => setTimeout(r, ms)), au = new Audio(); au.preload = 'auto';
+const G = {}, packs = {}, NUM = new Map([...ALL.keys()].map((k, i) => [k, i])); window.GOLOS = (v, o) => { G[v] = Object.assign(G[v] || {}, o) };
+const pack = (v, n) => packs[v + n] ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = `golos/${v}-${n}.js`; s.onload = ok; s.onerror = () => { delete packs[v + n]; s.remove(); no() }; document.head.append(s) });
+const who = id => V.voice === 'both' ? ((NUM.get(id) + new Date().getDate()) % 2 ? '4' : '0') : V.voice;
+// первое касание открывает звук на планшете
+const wake = () => { au.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA='; au.play().catch(() => {}) }; document.addEventListener('click', wake, { once: true, capture: true });
+let url = '', stopNow = () => {};
+const play = (b64, rate) => new Promise(done => {
+  const a = atob(b64), u = new Uint8Array(a.length); for (let i = 0; i < a.length; i++) u[i] = a.charCodeAt(i);
+  const old = url; url = URL.createObjectURL(new Blob([u], { type: 'audio/mpeg' })); au.src = url; if (old) URL.revokeObjectURL(old);
+  au.preservesPitch = au.webkitPreservesPitch = true; au.defaultPlaybackRate = au.playbackRate = rate;
+  const end = ok => { au.onended = au.onerror = null; stopNow = () => {}; done(ok) }; stopNow = () => end(false); au.onended = () => end(true); au.onerror = () => end(false);
+  au.play().catch(e => { if (e.name === 'NotAllowedError') tell('Нажми «Послушать»: планшет включает звук только после касания.'); end(false) });
+});
+// k: 0 вся фраза, 1, 2, 3… её части. «Медленно» читает по частям с паузами
+const FULL = { norm: 1, calm: .85, slow: .72 }, PART = { norm: 1.15, calm: 1, slow: .9 };
+async function speak(id, k = 0) {
+  const me = ++seq; stopNow(); au.pause(); lit(true);
+  const v = who(id), n = Math.floor(NUM.get(id) / 20);
+  try { await pack(v, n) } catch { if (me === seq) { lit(false); tell('Голос ещё не загрузился. Текст можно открыть кнопкой «Показать текст».') } return }
+  const cnt = pieces(ALL.get(id)).length, L = k ? [k] : V.sp === 'slow' && cnt > 1 ? Array.from({ length: cnt }, (_, i) => i + 1) : [0];
+  for (let i = 0; i < L.length; i++) { if (i) await nap(900); if (me !== seq || !await play(G[v][id + '-' + L[i]], (L[i] ? PART : FULL)[V.sp])) break }
+  if (me === seq) lit(false);
+}
+let sound = false; const lit = on => { sound = on; document.querySelectorAll('[data-a="say"]').forEach(e => e.classList.toggle('snd', on)) };
+const pieces = x => x.dir === 'fr' ? x.f.split('|').map(t => t.trim()) : x.s.split(/(?<=[,?:]) /).reduce((o, t) => { if (o.length && o.at(-1).length < 9) o[o.length - 1] += ' ' + t; else o.push(t); return o }, []);
+const hush = () => { seq++; stopNow(); au.pause(); lit(false) };
+let tm; const tell = t => { const e = $('#say'); e.textContent = t; e.hidden = false; clearTimeout(tm); tm = setTimeout(() => e.hidden = true, 6000) };
+
+/* ---------- круг ---------- */
+const STEP = [1, 3, 7, 14, 30];
+let S = null, view = 'home', back = 'home', openText = false, parts = false, ask = null, allWords = false, opened = {};
+function pick(dir) {
+  const L = [...ALL.values()].filter(x => x.dir === dir), t = day(), seen = x => J.phrases[x.id];
+  const due = L.filter(x => seen(x) && seen(x).due <= t).sort((a, b) => seen(a).due < seen(b).due ? -1 : 1), fresh = L.filter(x => !seen(x));
+  const rep = due.slice(0, Math.max(3, 10 - fresh.length)), out = [...rep, ...fresh.slice(0, 10 - rep.length)];
+  if (out.length < 10) out.push(...L.filter(x => !out.includes(x)).sort((a, b) => seen(a).box - seen(b).box || (seen(a).last < seen(b).last ? -1 : 1)).slice(0, 10 - out.length));
+  return out.map(x => x.id);
+}
+const plan = () => { const a = [...pick('fr'), ...pick('ru')], n = a.filter(i => !J.phrases[i]).length; return { a, n, r: a.length - n } };
+const keep = () => put('sessions', 'current', S ? JSON.parse(JSON.stringify(S)) : null);
+function openSaved() { const s = J.sessions.current; S = s && s.phase !== 'end' && [...s.fr, ...s.ru].every(i => ALL.has(i)) ? JSON.parse(JSON.stringify(s)) : null }
+function start() { const { a } = plan(); S = { day: day(), fr: a.slice(0, 10), ru: a.slice(10), phase: 'fr', i: 0, ans: {} }; keep(); go('work') }
+const cur = () => ALL.get(S[S.phase === 'ru' || S.phase === 'razru' ? 'ru' : 'fr'][S.i]);
+function record(id, ok, text) {
+  const p = J.phrases[id], t = day(), first = !p || p.last !== t; let box = p?.box ?? -1, due = p?.due;
+  if (first) { box = ok ? Math.max(1, Math.min(5, box + 1)) : 0; due = day(ok ? (STEP[box] ?? 90) : 1) } else if (!ok) { box = 0; due = day(1) }
+  put('phrases', id, { box, due, last: t, seen: (p?.seen || 0) + 1, right: (p?.right || 0) + (ok ? 1 : 0), hist: [...(p?.hist || []), { d: t, ok, t: text }].slice(-6) });
+  const d = J.days[t] || { rounds: 0, phrases: 0 }; put('days', t, { ...d, phrases: d.phrases + 1 });
+}
+const badFr = () => S.fr.filter(i => S.ans[i]?.g && S.ans[i].g !== 'yes'), badRu = () => S.ru.filter(i => S.ans[i]?.g && S.ans[i].g !== 'yes');
+function finish(full) { S.full = full; S.phase = 'end'; if (full) { const t = day(), d = J.days[t] || { rounds: 0, phrases: 0 }; put('days', t, { ...d, rounds: d.rounds + 1 }) } keep() }
+
+/* ---------- рисунки и куски ---------- */
+const I = { kniga: 'M4 6.500c4-1.500 7.500-1 10 1.300 2.500-2.300 6-2.800 10-1.300V22c-4-1.500-7.500-1-10 1.300C11.500 21 8 20.500 4 22zM14 7.800v15.500', zh: 'M2.450 4.500h23.100M4 4.500v18h20v-18M14 4.500v18M4 10.500h20M4 16.500h20M8 7.500h2M18 7.500h2M8 13.500h2M18 13.500h2M8 19.500h2M18 19.500h2M6.500 22.500V25M21.500 22.500V25', hv: 'M7 3.500h14v21H7zM10.500 14.500l2.700 2.700 4.500-6', zv: 'M5 11v6h4.500l6 4.500v-15l-6 4.500zM19 10.500c1.800 2 1.800 5 0 7M22 7.500c3.400 3.700 3.400 9.300 0 13', vid: 'M14 5.500a8.500 8.500 0 100 17 8.500 8.500 0 000-17z' };
+const ic = n => `<svg class="i" viewBox="0 0 28 28" aria-hidden="true"><path d="${I[n]}"/>${n === 'vid' ? '<path fill="currentColor" stroke="none" d="M14 5.500a8.500 8.500 0 010 17z"/>' : ''}</svg>`;
+const b = (a, t, cls = 'q', x = '') => `<button class="${cls}" data-a="${a}" ${x}>${t}</button>`;
+const lab = (t, r = '') => r ? `<div class="row lab"><span>${t}</span><span>${r}</span></div>` : `<div class="lab">${t}</div>`;
+const big = (n, t, c, s = '') => `<div class="big ${s}"><span style="color:${c}">${n}</span>${t}</div>`;
+const tick = '<svg class="tick" viewBox="0 0 26 22" role="img" aria-label="Верно"><path d="M3 12c2 2 4 5 5.500 7C12 12 17 6 23.500 2.500"/></svg>';
+const speeds = () => lab('скорость') + `<div class="wrap" style="margin-top:-10px">${[['norm', 'Обычно'], ['calm', 'Спокойно'], ['slow', 'Медленно']].map(([k, t]) => b('speed', t, 'q' + (V.sp === k ? ' sel' : ''), `data-v="${k}" aria-pressed="${V.sp === k}"`)).join('')}</div>`;
+const askBox = id => ask === id ? `<div class="ask"><label class="lab" for="askt">что спросить у Claude</label><textarea id="askt" rows="3" placeholder="Можно оставить пустым: фразу и твой ответ я увижу и так."></textarea><div class="wrap">${b('ask-save', 'Отложить вопрос', 'q u')}${b('ask-no', 'Не надо')}</div></div>` : '';
+const tools = id => `<div class="wrap">${b('rule', 'Подробнее о правиле', 'q u')}${b('ask', 'Спросить у Claude', 'q', `data-id="${id}"`)}</div>${askBox(id)}`;
+const listen = (id, t = 'Послушать') => b('say', ic('zv') + t, 'q', `data-id="${id}"`);
+
+function nav() {
+  const work = view === 'work' && S && S.phase !== 'end';
+  $('#nav').innerHTML = b('home', ic('kniga') + 'Занятие', view === 'journal' ? '' : 'on') + b('journal', ic('zh') + 'Журнал', view === 'journal' ? 'tab' : '') + '<span class="grow"></span>' + (work ? b('quit', ic('hv') + 'Хватит', '') : '') + b('vid', ic('vid') + 'Вид', '', 'aria-expanded="' + !$('#vid').hidden + '"');
+}
+function drawVid() {
+  const o = (k, v, t) => b('set', t, (k === 'st' ? V.v >> 1 : k === 'li' ? V.v & 1 : V.voice) === v ? 'on' : '', `data-k="${k}" data-v="${v}"`);
+  $('#vid').innerHTML = lab('поверхность') + `<div class="wrap">${o('st', 0, 'Бумага')}${o('st', 1, 'Сукно')}</div>` + lab('свет') + `<div class="wrap">${o('li', 0, 'День')}${o('li', 1, 'Вечер')}</div>` + lab('голос') + `<div class="wrap">${o('vo', 'both', 'По очереди')}${o('vo', '0', 'Первый')}${o('vo', '4', 'Пятый')}</div>` + speeds();
+}
+
+const VIEWS = {
+  home() {
+    const tot = Object.values(J.days), n = tot.reduce((s, d) => s + d.phrases, 0), pl = plan(), now = new Date(), wd = (now.getDay() + 6) % 7;
+    const week = ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс'].map((d, i) => { const x = J.days[day(i - wd)], v = x ? x.rounds || '½' : i < wd ? '–' : i === wd ? '·' : ''; return `<div class="lab"><b style="color:${i === wd && !x ? 'var(--red)' : x ? 'var(--ink)' : 'var(--soft)'}">${v || '&nbsp;'}</b>${i === wd ? '<span style="color:var(--ink)">сегодня</span>' : d}</div>` }).join('');
+    return `<section class="sheet grow" style="gap:12px"><span class="grow"></span><div style="text-align:center"><div class="lab">тема недели</div><h1 style="font-size:38px;line-height:1.25">${P.topic.name}</h1><p style="font-size:19px">${P.topic.ex}</p><p lang="fr" style="font-style:italic;color:var(--soft)">${P.topic.sub}</p></div><span class="grow"></span>
+    ${lab(pl.n ? 'сегодня' : 'новых фраз пока нет, круг из повторений')}<div class="two">${big(pl.n, many(pl.n, 'новая фраза', 'новые фразы', 'новых фраз'), '#3b6e4d')}${big(pl.r, 'на повторение', '#2f527a')}</div><hr>
+    ${lab('уже пройдено')}<div class="two">${big(n, many(n, 'фраза', 'фразы', 'фраз'), 'var(--ink)', 's')}${big(tot.length, many(tot.length, 'день занятий', 'дня занятий', 'дней занятий'), 'var(--ink)', 's')}</div><hr>
+    ${lab('круги на этой неделе')}<div class="days">${week}</div><p class="lab" id="load" style="text-align:center;margin-top:4px">${loadText()}</p></section>
+    ${S && S.phase !== 'end' ? b('resume', 'Продолжить круг', 'slip') + `<div style="text-align:center">${b('fresh', 'Начать новый круг', 'onb u')}</div>` : b('start', 'Начать', 'slip', 'style="min-height:66px;font-size:25px"')}`;
+  },
+  work() { return VIEWS[S.phase]() },
+  fr() {
+    const x = cur(), ps = x.f.split('|').map(s => s.trim());
+    return `<section class="sheet grow" style="gap:12px">${lab('на русский', S.i + 1 + ' из 10')}
+    <button data-a="say" data-id="${x.id}" style="font:400 26px Literata,serif;gap:14px;min-height:60px">${ic('zv')}Послушать</button>
+    ${speeds()}<div class="wrap">${b('parts', 'По частям', parts ? 'q u' : 'q')}${b('text', openText ? 'Скрыть текст' : 'Показать текст', 'q u')}</div>
+    ${parts ? `<div class="wrap">${ps.map((p, i) => b('part', ic('zv') + (i + 1) + '-я часть', 'q', `data-i="${i}"`)).join('')}</div>` : ''}
+    ${openText ? `<p class="fr" lang="fr">${esc(plain(x.f))}</p>` : ''}<hr>
+    <label class="lab" for="t">твой перевод, непонятное слово: «?»</label><textarea id="t" class="grow" style="min-height:150px" autocomplete="off">${esc(S.ans[x.id]?.t)}</textarea></section>${b('cmp', 'Сравнить с образцом', 'slip')}`;
+  },
+  cmp() {
+    const x = cur(), a = S.ans[x.id] || {};
+    return `<section class="sheet grow">${lab('по-французски', S.i + 1 + ' из 10')}<p class="fr" lang="fr">${esc(plain(x.f))}</p>${listen(x.id, 'Послушать ещё раз')}<hr>
+    <div>${lab('ты перевёл')}<p style="font-size:19px">${a.t ? esc(a.t) : '<span style="color:var(--soft)">пусто</span>'}</p>${b('edit', 'Исправить', 'q u')}</div><div>${lab('образец')}<p style="font-size:19px">${esc(x.r)}</p></div></section>
+    <p class="lab onb" style="font-size:16px">Смысл совпал? Слова могут быть другими. Объяснения будут после десятой фразы.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">${b('g', 'Да', 'slip', 'data-g="yes"')}${b('g', 'Частично', 'slip y', 'data-g="part" style="padding:12px 4px;font-size:19px"')}${b('g', 'Нет', 'slip r', 'data-g="no"')}</div>`;
+  },
+  razfr() {
+    const done = S.fr.filter(i => S.ans[i]?.g), bad = badFr(), rest = done.filter(i => !bad.includes(i));
+    const one = (i, open) => { const x = ALL.get(i), a = S.ans[i]; return `<section class="sheet"><p class="fr" lang="fr">${esc(plain(x.f))}</p>${open ? `${listen(i)}<div>${lab('ты перевёл')}<p>${esc(a.t) || 'пусто'}</p></div><div>${lab('образец')}<p>${esc(x.r)}</p></div><hr><div class="why">${x.why}</div><hr>${tools(i)}` : b('open', 'Открыть разбор', 'q u', `data-id="${i}"`)}</section>` };
+    const head = !bad.length ? 'Все фразы ты понял' : bad.length === 1 ? 'Разберём одну фразу' : `Разберём ${bad.length} ${many(bad.length, 'фразу', 'фразы', 'фраз')}`;
+    return `<section class="sheet" style="gap:6px"><h1>${head}</h1><p>${bad.length ? 'Они вернутся завтра. ' : ''}${rest.length ? 'Разборы понятых фраз лежат ниже, их можно открыть.' : ''}</p></section>${bad.map(i => one(i, true)).join('')}${rest.map(i => one(i, opened[i])).join('')}${b('next', S.quit ? 'Готово' : 'Дальше: на французский', 'slip')}`;
+  },
+  ru() {
+    const x = cur();
+    return `<section class="sheet grow" style="padding-bottom:12px;gap:14px">${lab('на французский', S.i + 1 + ' из 10')}<h1 style="font-size:26px;line-height:1.35">${esc(x.r)}</h1><hr><label class="lab" for="t">твой перевод</label>
+    <textarea id="t" lang="fr" class="grow" style="min-height:150px;font-size:22px" spellcheck="false" autocapitalize="sentences" autocorrect="off" autocomplete="off">${esc(S.ans[x.id]?.t)}</textarea>
+    <div class="keys">${[...'éèêëàâçùûôîïœ’'].map(c => b('key', c, 'q', `data-c="${c}"`)).join('')}</div></section>${b('done', S.i < 9 ? 'Готово' : 'Готово, к разбору', 'slip')}${S.i ? `<div style="text-align:center">${b('prev', 'К предыдущей фразе', 'onb u')}</div>` : ''}`;
+  },
+  razru() {
+    const done = S.ru.filter(i => S.ans[i]?.g), bad = badRu(), rest = done.filter(i => !bad.includes(i)), id = bad[S.i];
+    if (!id) return `<section class="sheet" style="gap:6px"><h1>${bad.length ? 'Остальное верно' : 'Всё верно'}</h1><p>${rest.length ? 'Здесь твои фразы, которые совпали. Разбор можно открыть и у них.' : 'Совпавших фраз в этот раз нет, все они уже разобраны.'}</p></section>${rest.map(i => VIEWS.one(i, opened[i])).join('')}${b('next', 'Готово', 'slip')}`;
+    return VIEWS.one(id, true, `${S.i + 1} из ${bad.length}`) + b('next', S.i + 1 < bad.length ? 'Следующий разбор' : 'Дальше', 'slip');
+  },
+  one(id, open, num) {
+    const x = ALL.get(id), a = S.ans[id], c = C.check(x, a.t || ''), blank = !(a.t || '').trim();
+    const line = r => `<div class="row" style="align-items:flex-end"><div class="ans" lang="fr">${r.runs.map(q => !q.bad ? `<span>${esc(q.u)}</span>` : `<span class="fix"><em>${esc(q.v) || '&nbsp;'}</em>${q.u ? `<s>${esc(q.u)}</s>` : '<s class="no" aria-label="пропущено">‸</s>'}</span>`).join('')}</div>${r.ok || r.soft ? tick : ''}</div>`;
+    const msg = blank ? '<p>Ты оставил эту фразу пустой. Посмотри, как она складывается, она вернётся завтра.</p>' : c.soft ? '<p>Верно. Поправлены только значки над буквами.</p>' : c.ok ? '' : c.errs.length ? c.errs.join('') : '<p>Здесь твой вариант разошёлся с моими, а готового объяснения именно на такой случай у меня нет. Красным показан ближайший к твоему верный перевод. Возможно, и твой хорош: тогда нажми «Спросить у Claude», посмотрю сама, когда ты отдашь журнал.</p>';
+    return `<section class="sheet">${num ? lab('разбор', num) : ''}<h1 style="font-size:25px;line-height:1.35">${esc(x.r)}</h1>${!open ? `<p class="fr ok" lang="fr">${esc(a.t)}</p>${b('open', 'Открыть разбор', 'q u', `data-id="${id}"`)}` : `<hr><div class="sides"><div style="display:flex;flex-direction:column;gap:20px">${blank ? '' : `<div>${lab('ты написал')}${c.parts.map(line).join('')}</div>`}<div>${lab('как можно сказать')}<p class="fr" lang="fr" style="font-size:21px">${esc(x.s)}</p>${listen(id)}</div></div><div class="why">${msg}${msg ? '<h2>Как устроена фраза</h2>' : ''}${x.why}${tools(id)}</div></div>`}</section>`;
+  },
+  end() {
+    const g = [...S.fr, ...S.ru].filter(i => S.ans[i]?.g), y = g.filter(i => S.ans[i].g === 'yes').length, later = !S.full && (S.miss || []).length;
+    return `<section class="sheet grow"><span class="grow"></span><h1 style="text-align:center;font-size:40px;line-height:1.2">${S.full ? 'Ещё или хватит?' : 'На сегодня хватит'}</h1><span class="grow"></span><div class="dots">Пройдено фраз<b>${g.length}</b></div><div class="dots">Получилось сразу<b>${y}</b></div><div class="dots">Вернутся завтра<b>${g.length - y}</b></div><hr><p>${S.full ? 'Круг записан, занятие засчитано.' : g.length ? 'Сделанное записано, занятие засчитано. Остальные фразы никуда не денутся.' : 'Фразы никуда не денутся.'}</p></section>
+    ${later ? b('review', 'Посмотреть разбор', 'slip') : ''}<div class="two" style="gap:16px">${b('start', 'Ещё круг', later ? 'slip y' : 'slip', 'style="min-height:66px"')}${b('journal', S.full ? 'Хватит' : 'В журнал', 'slip y', 'style="min-height:66px"')}</div>`;
+  },
+  rule() { return `<section class="sheet">${b('back', 'Назад', 'q u')}<div class="rule">${P.rule}</div><hr>${b('ask', 'Осталось неясно, спросить у Claude', 'q', 'data-id="rule"')}${askBox('rule')}${b('back', 'Назад', 'q u')}</section>` },
+  journal() {
+    const W = new Map(); for (const [id, p] of Object.entries(J.phrases)) for (const [f, r] of ALL.get(id)?.w || []) { const o = W.get(f); if (!o || p.box < o.box) W.set(f, { f, r, box: p.box, due: p.due }) }
+    const L = [...W.values()].sort((a, c) => a.due < c.due ? -1 : 1), st = x => x.box >= 5 ? 'выученное' : x.box >= 2 ? 'знакомое' : 'новое', cnt = s => L.filter(x => st(x) === s).length;
+    const when = d => { const n = Math.round((new Date(d + 'T12:00') - new Date(day() + 'T12:00')) / 864e5); return n <= 0 ? 'сегодня' : n === 1 ? 'завтра' : `через ${n} ${many(n, 'день', 'дня', 'дней')}` };
+    const tot = Object.values(J.days), n = tot.reduce((s, d) => s + d.phrases, 0), ru = Object.entries(J.phrases).filter(([i]) => ALL.get(i)?.dir === 'ru').map(x => x[1]), good = ru.filter(p => p.box > 0).length;
+    const Q = Object.entries(J.questions).sort((a, c) => a[1].at < c[1].at ? 1 : -1), h = t => `<h2 style="margin:0">${t}</h2>`;
+    return `<div class="grid"><div class="grid"><section class="sheet"><div class="two">${big(tot.length, many(tot.length, 'день занятий', 'дня занятий', 'дней занятий'), 'var(--ink)', 's')}${big(n, many(n, 'фраза', 'фразы', 'фраз'), 'var(--ink)', 's')}</div></section>
+    <section class="sheet">${h('Слова и сочетания')}<div class="dots">новые<b>${cnt('новое')}</b></div><div class="dots">знакомые<b>${cnt('знакомое')}</b></div><div class="dots">выученные<b>${cnt('выученное')}</b></div>${lab('выученным слово станет, когда ты вспомнишь его через 30 дней')}${L.slice(0, allWords ? 999 : 5).map(x => `<div class="word"><div><div lang="fr" style="font-size:20px">${esc(x.f)}</div><div style="font-size:16px;color:var(--soft)">${esc(x.r)}</div></div><div class="lab">${st(x)}<br>${when(x.due)}</div></div>`).join('') || '<p>Появятся после первой фразы.</p>'}${L.length > 5 ? b('words', allWords ? 'Свернуть' : 'Все ' + L.length, 'q u') : ''}</section></div>
+    <div class="grid"><section class="sheet">${h('Грамматика')}<div><div>${P.topic.name}</div>${lab(ru.length ? `в переводе на французский верно ${good} из ${ru.length}` : 'ещё не встречалось')}</div>${b('rule', 'Открыть правило', 'q u')}</section>
+    ${P.level.length ? `<section class="sheet">${h('Уровень')}${P.level.map(([a, c]) => `<div>${lab(a)}${c}</div>`).join('')}</section>` : ''}
+    <section class="sheet" style="background:#e9e0c0;color:#2a2926">${h('Вопросы для Claude')}${Q.map(([id, q]) => `<div>${q.q ? esc(q.q) : '<span style="color:#655f53">Посмотри мой вариант</span>'}${q.ph ? `<p style="font-size:16px;font-style:italic">${esc(q.ph)}</p>` : ''}${b('q-del', 'Убрать', 'q', `data-id="${id}" style="font-size:14px"`)}</div>`).join('') || '<p>Пока пусто.</p>'}${ask === 'free' ? askBox('free') : b('ask', 'Добавить вопрос', 'q u', 'data-id="free"')}</section>
+    <section class="sheet">${h('Новая неделя')}<p>Когда фразы подойдут к концу, отдай мне журнал: пришли файл в чат и напиши «обнови заготовку». По твоим ошибкам и вопросам я составлю следующую.</p><div class="wrap">${b('give', 'Отдать журнал', 'q u')}${b('take', 'Вернуть журнал из файла')}</div><input type="file" id="file" accept=".txt,.json,text/plain,application/json" hidden></section></div></div>`;
+  }
+};
+function draw() {
+  document.documentElement.dataset.v = V.v; nav(); if (view === 'work' && !S) view = 'home';
+  app.className = view === 'journal' ? 'fold' : view === 'work' && S.phase === 'razru' ? 'wide' : '';
+  app.innerHTML = VIEWS[view]();
+}
+function go(v) { hush(); view = v; openText = parts = false; ask = null; draw(); scrollTo(0, 0); if (v === 'work') { if (S.phase === 'fr') speak(cur().id); if (!noisy) $('#t')?.focus() } }
+const save = () => { const t = $('#t'); if (t && S) { const x = cur(); S.ans[x.id] = { ...S.ans[x.id], t: t.value } } };
+
+const ACT = {
+  home() { save(); if (S) keep(); go('home') }, journal() { save(); if (S) keep(); go('journal') },
+  start, resume() { go('work') }, fresh: start,
+  vid() { const v = $('#vid'); v.hidden = !v.hidden; drawVid(); nav() },
+  set(e) { const { k, v } = e.dataset; if (k === 'st') V.v = v * 2 + (V.v & 1); if (k === 'li') V.v = (V.v & 2) + +v; if (k === 'vo') V.voice = v; ls.set('view', V); document.documentElement.dataset.v = V.v; drawVid() },
+  say(e) { speak(e.dataset.id) },
+  speed(e) { V.sp = e.dataset.v; ls.set('view', V); document.querySelectorAll('[data-a="speed"]').forEach(x => { const on = x.dataset.v === V.sp; x.classList.toggle('sel', on); x.setAttribute('aria-pressed', on) }); if (view === 'work' && S?.phase === 'fr') speak(cur().id) },
+  part(e) { speak(cur().id, +e.dataset.i + 1) },
+  parts() { save(); parts = !parts; draw() }, text() { save(); openText = !openText; draw() },
+  cmp() { save(); S.phase = 'cmp'; keep(); go('work') }, edit() { S.phase = 'fr'; view = 'work'; draw(); $('#t').focus() },
+  g(e) { const x = cur(); S.ans[x.id] = { ...S.ans[x.id], g: e.dataset.g }; record(x.id, e.dataset.g === 'yes', S.ans[x.id].t || ''); if (S.i < 9) { S.i++; S.phase = 'fr' } else S.phase = 'razfr'; keep(); go('work') },
+  key(e) { const t = $('#t'); t.setRangeText(e.dataset.c, t.selectionStart, t.selectionEnd, 'end'); t.focus(); save() },
+  prev() { save(); S.i--; keep(); go('work') },
+  done() { save(); if (S.i < 9) S.i++; else { gradeRu(); S.phase = 'razru'; S.i = 0 } keep(); go('work') },
+  open(e) { opened[e.dataset.id] = 1; draw() },
+  next() {
+    if (S.phase === 'razfr') { if (S.quit) { S.miss = []; S.phase = 'end' } else { S.phase = 'ru'; S.i = 0 } keep() }
+    else if (S.i < badRu().length) { S.i++; keep() } else if (S.quit) { S.miss = []; S.phase = 'end'; keep() } else finish(true);
+    go('work');
+  },
+  quit() {
+    save(); const ph = S.phase; S.miss = [];
+    if (ph === 'fr' || ph === 'cmp') { if (S.fr.some(i => S.ans[i]?.g)) S.miss = ['fr'] } else if (ph === 'ru') { gradeRu(); if (S.ru.some(i => S.ans[i]?.g)) S.miss = ['ru'] }
+    S.quit = true; if (ph === 'razru') { S.quit = false; finish(true) } else finish(false); go('work');
+  },
+  review() { S.phase = S.miss[0] === 'fr' ? 'razfr' : 'razru'; S.i = 0; go('work') },
+  rule() { back = view; const y = scrollY; go('rule'); ACT.y = y }, back() { view = back; ask = null; draw(); scrollTo(0, ACT.y || 0) },
+  ask(e) { ask = e.dataset.id; const y = scrollY; draw(); scrollTo(0, y); $('#askt').focus({ preventScroll: true }) }, 'ask-no'() { ask = null; const y = scrollY; draw(); scrollTo(0, y) },
+  'ask-save'() { const x = ALL.get(ask), q = $('#askt').value.trim(); if (!q && !x) return tell('Напиши вопрос, и я его отложу.'); put('questions', 'q' + Date.now(), { at: Date.now(), q, id: ask, ph: x ? (x.dir === 'fr' ? plain(x.f) : x.r) : '', ans: x && S?.ans[x.id]?.t || '' }); ACT['ask-no'](); tell('Отложила. Вопрос лежит в журнале.') },
+  'q-del'(e) { put('questions', e.dataset.id, null); draw() }, words() { allWords = !allWords; draw() }, give, take() { $('#file').click() }
+};
+function gradeRu() { for (const i of S.ru) { const a = S.ans[i]; if (a?.g || (!a?.t?.trim() && S.i < 9)) continue; const ok = !!a?.t && C.check(ALL.get(i), a.t).ok; S.ans[i] = { t: a?.t || '', g: ok ? 'yes' : 'no' }; record(i, ok, a?.t || '') } }
+document.addEventListener('click', e => {
+  const x = e.target.closest('[data-a]'); if (!e.target.closest('#vid') && x?.dataset.a !== 'vid' && !$('#vid').hidden) { $('#vid').hidden = true; nav() }
+  if (x) ACT[x.dataset.a](x);
+});
+let sv; document.addEventListener('input', e => { if (e.target.id === 't') { save(); clearTimeout(sv); sv = setTimeout(() => ls.set('sessions', { current: S }), 300) } });
+document.addEventListener('keydown', e => { if (e.target.id === 't' && e.key === 'Enter' && !e.shiftKey && !noisy && !e.isComposing) { e.preventDefault(); ACT[S.phase === 'ru' ? 'done' : 'cmp']() } if (e.key === 'Escape' && !$('#vid').hidden) { $('#vid').hidden = true; nav() } });
+document.documentElement.dataset.v = V.v; openSaved(); draw(); stock();
+document.addEventListener('change', e => { if (e.target.id === 'file' && e.target.files[0]) takeBack(e.target.files[0]) });
+}
+</script>
+</body>
+</html>
